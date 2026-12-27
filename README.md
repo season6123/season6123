@@ -1,16 +1,27 @@
-## Hi there 👋
+# Omar Gizaz
 
-<!--
-**season6123/season6123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Technical implementation · API integrations · SaaS product & customer operations**
 
-Here are some ideas to get you started:
+I build software around real customer problems. As co-founder of Indexburg, I took an EdTech product from early AI-marking experiments to a production SaaS serving 25 teachers and 4,000+ students. I led customer discovery, demos and onboarding, and became the primary contributor to its later codebase.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+### [Indexburg — engineering showcase](https://github.com/cloudxlearn/indexburg-showcase)
+Production SaaS for classroom integrations, attendance, analytics and automated parent reporting. Explore the system architecture, OAuth and event processing, queue reliability, data reconciliation, reporting workflows and testing decisions.
+
+### [AI Apartment Observer — engineering showcase](https://github.com/Ai-Apartment-Observor/ai-apartment-observer-showcase)
+A multimodal property-inspection prototype using Python and Gemini. Explore evidence-linked observations, video frame selection, structured output validation and evaluation trade-offs.
+
+Both showcases document real engineering work; original proprietary source code remains private.
+
+## Technical focus
+
+- **Application development:** TypeScript, Python, React, Next.js, NestJS
+- **Integrations and data:** REST APIs, OAuth, webhooks, Google Classroom, WhatsApp Business API, PostgreSQL, Redis, BullMQ
+- **Infrastructure and reliability:** Docker, AWS S3, Cloudflare, asynchronous jobs, retries, observability and regression testing
+- **Applied AI:** LLM integrations, multimodal workflows, structured outputs and model evaluation
+- **Customer-facing delivery:** technical troubleshooting, onboarding, implementation, product feedback and workflow design
+
+I am interested in roles where I can combine technical problem-solving with customer-facing implementation and product work.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/omar-gizaz-b9aa30397/)
